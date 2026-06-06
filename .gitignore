@@ -1,0 +1,16 @@
+# Common OS/editor noise
+Thumbs.db
+.DS_Store
+
+# Common simulator/transient files
+*.log
+*.jou
+*.backup.jou
+*.pb
+*.wdb
+*.vcd
+*.vvp
+*.tmp
+
+# Optional local backup files
+*~
